@@ -1,0 +1,5 @@
+Exporta tu modelo desde Blender como GLB y guárdalo aquí con el nombre:
+modelo-ejemplo.glb
+
+En Blender: Archivo > Exportar > glTF 2.0. Selecciona formato GLB.
+Si usas otro nombre, cambia la ruta del atributo src del elemento model-viewer en index.html.

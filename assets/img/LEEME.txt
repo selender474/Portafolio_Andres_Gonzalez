@@ -1,0 +1,10 @@
+Coloca aquí tus imágenes y renders.
+Nombres usados por la plantilla:
+- proyecto-unity.jpg
+- proyecto-unreal.jpg
+- proyecto-vr.jpg
+- render-blender-1.jpg
+- render-blender-2.jpg
+
+Puedes usar PNG o WEBP, pero si cambias la extensión también debes cambiarla en index.html.
+Recomendación: imágenes horizontales de 1200 x 800 px aproximadamente.
