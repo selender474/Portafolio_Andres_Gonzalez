@@ -1,4 +1,4 @@
- :root {
+:root {
   --bg: #0d0b18;
   --panel: #151126;
   --panel-2: #1d1834;
@@ -122,6 +122,7 @@ model-viewer { width: 100%; height: 100%; min-height: 270px; background: transpa
   .about { grid-template-columns: .35fr 1fr; }
   .big-index { font-size: 120px; }
 }
+
 @media (max-width: 620px) {
   .topbar { padding: 17px 6%; }
   .brand { font-size: 9px; }
@@ -143,10 +144,13 @@ model-viewer { width: 100%; height: 100%; min-height: 270px; background: transpa
   .section-intro { margin-top: 18px; }
   .project-grid, .model-grid { grid-template-columns: 1fr; gap: 32px; }
   .project-image, .render-image, .model-view { height: 245px; }
-  .about { padding: 75px 6%; display: block; }
+
+  /* SOBRE MÍ (corregido) */
+  .about { padding: 75px 6%; display: block; position: relative; }
   .about-index { margin-bottom: 20px; }
-  .big-index { position: absolute; right: 6%; top: -5px; font-size: 85px; }
+  .big-index { position: absolute; right: 6%; top: 45px; font-size: 85px; }
   .about-content h2 { font-size: 38px; position: relative; }
+
   .skill-row { grid-template-columns: 30px 1fr 20px; gap: 10px; padding: 15px 0; }
   .skill-row h3 { font-size: 14px; margin: 0; }
   .skill-row p { grid-column: 2; grid-row: 2; margin: 0; font-size: 9px; line-height: 1.6; }
@@ -160,107 +164,53 @@ model-viewer { width: 100%; height: 100%; min-height: 270px; background: transpa
   .social-links { gap: 11px; }
   .social-links a { font-size: 8px; }
   .copyright { display: none; }
-  }
-
-
-
-/* GALERÍA BLENDER */
-.model-pair {
-    display: flex !important;
-    flex-direction: row !important;
-    flex-wrap: nowrap !important;
-    gap: 25px;
-    width: 100%;
-    margin-bottom: 50px;
 }
-
-.model-pair .model-card {
-    flex: 1 1 50%;
-    width: 50%;
-    min-width: 0;
-}
-
-.model-pair .model-view,
-.model-pair .render-image {
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    height: auto;
-    display: block;
-    overflow: hidden;
-}
-
-.model-pair model-viewer {
-    width: 100%;
-    height: 100%;
-}
-
-.model-pair .render-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-}
-
-@media (max-width: 620px) {
-    .model-pair {
-        flex-direction: column !important;
-    }
-
-    .model-pair .model-card {
-        width: 100%;
-    }
-}
-
 
 /* =================================
-   GALERÍA BLENDER - DISEÑO DEFINITIVO
+   GALERÍA BLENDER
 ================================= */
-
 .models .model-pair {
-    display: grid !important;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    grid-auto-flow: column;
-    gap: 25px;
-    width: 100%;
-    align-items: start;
-    margin-bottom: 55px;
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  grid-auto-flow: column;
+  gap: 25px;
+  width: 100%;
+  align-items: start;
+  margin-bottom: 55px;
 }
 
 .models .model-pair .model-card {
-    width: 100% !important;
-    min-width: 0 !important;
-    margin: 0 !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
 }
 
 .models .model-pair .model-view,
 .models .model-pair .render-image {
-    width: 100% !important;
-    height: auto !important;
-    aspect-ratio: 1 / 1 !important;
-    overflow: hidden;
-    display: block;
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 1 / 1 !important;
+  overflow: hidden;
+  display: block;
 }
 
 .models .model-pair model-viewer {
-    width: 100% !important;
-    height: 100% !important;
-    display: block;
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
 }
 
 .models .model-pair .render-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 /* CELULARES */
 @media (max-width: 620px) {
-    .models .model-pair {
-        grid-template-columns: 1fr !important;
-        grid-auto-flow: row;
-    }
+  .models .model-pair {
+    grid-template-columns: 1fr !important;
+    grid-auto-flow: row;
+  }
 }
-
-
-
-
